@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El Nasr Mining Co. — Redesign Concept (Unsolicited)</title>
+<style>
+:root{--ink:#101826;--sand:#c8a24a;--sand2:#e8c877;--bg:#f7f5f0;--card:#ffffff;--line:#e5e0d5}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:var(--bg);color:var(--ink);line-height:1.7}
+.notice{background:#fff7e0;border-bottom:2px solid var(--sand);padding:10px 18px;font-size:14px;text-align:center}
+header{position:sticky;top:0;background:var(--ink);color:#fff;z-index:10;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.bar{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;flex-wrap:wrap;gap:10px}
+.brand{font-size:22px;font-weight:700}.brand span{color:var(--sand2);display:block;font-size:12px;font-weight:400}
+nav a{color:#e9e4d8;text-decoration:none;margin:0 10px;font-size:15px}nav a:hover{color:var(--sand2)}
+.lang{background:var(--sand);color:var(--ink);border:0;padding:8px 16px;border-radius:20px;cursor:pointer;font-weight:700}
+.hero{background:linear-gradient(160deg,#101826,#31435e);color:#fff;padding:90px 20px;text-align:center}
+.hero h1{font-size:clamp(28px,5vw,46px);margin-bottom:14px}
+.hero p{max-width:760px;margin:0 auto 26px;color:#d6d9e0;font-size:17px}
+.btn{display:inline-block;background:var(--sand);color:var(--ink);padding:13px 30px;border-radius:30px;text-decoration:none;font-weight:700;margin:4px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid var(--sand)}
+section{max-width:1150px;margin:auto;padding:64px 20px}
+h2{font-size:30px;margin-bottom:8px}.sub{color:#7a7466;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;box-shadow:0 3px 10px rgba(16,24,38,.05)}
+.card h3{margin-bottom:8px;font-size:19px}.card .tag{display:inline-block;background:#f3ead2;color:#8a6d1f;font-size:12px;padding:3px 10px;border-radius:12px;margin-bottom:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;text-align:center}
+.stat b{font-size:38px;color:var(--sand);display:block}
+.strip{background:var(--ink);color:#fff}
+.strip .card{background:#1b2637;border-color:#2c3a52;color:#e9e4d8}
+footer{background:#0b111c;color:#9aa3b2;padding:40px 20px;text-align:center;font-size:14px}
+footer a{color:var(--sand2);text-decoration:none}
+[lang-en]{display:none}
+body.en [lang-en]{display:revert}body.en [lang-ar]{display:none}
+body.en{direction:ltr}
+</style>
+</head>
+<body>
+<div class="notice">
+<span lang-ar>نموذج إعادة تصميم غير رسمي (مبادرة شخصية) — غير تابع لشركة النصر للتعدين ولا معتمد منها. أُعد بواسطة علي زوبير لعرض إمكانيات التطوير.</span>
+<span lang-en>Unsolicited redesign concept — not affiliated with or endorsed by El Nasr Mining Co. Built by Aly Zopair as a capability demonstration.</span>
+</div>
+<header><div class="bar">
+<div class="brand"><span lang-ar>شركة النصر للتعدين</span><span lang-en>El Nasr Mining Co.</span><span lang-ar>EL NASR MINING CO.</span><span lang-en>شركة النصر للتعدين</span></div>
+<nav>
+<a href="#about" lang-ar>عن الشركة</a><a href="#about" lang-en>About</a>
+<a href="#products" lang-ar>المنتجات</a><a href="#products" lang-en>Products</a>
+<a href="#sites" lang-ar>المناجم والموانئ</a><a href="#sites" lang-en>Mines &amp; Ports</a>
+<a href="#investors" lang-ar>علاقات المستثمرين</a><a href="#investors" lang-en>Investors</a>
+<a href="#contact" lang-ar>اتصل بنا</a><a href="#contact" lang-en>Contact</a>
+</nav>
+<button class="lang" onclick="document.body.classList.toggle('en')">EN / ع</button>
+</div></header>
+<div class="hero">
+<h1 lang-ar>من قلب الصحراء.. ثروة تعدينية منذ 1960</h1>
+<h1 lang-en>Mining Egypt's mineral wealth since 1960</h1>
+<p lang-ar>شركة النصر للتعدين — إحدى شركات الشركة القابضة للصناعات المعدنية والتعدينية (قطاع الأعمال العام). استخراج وطحن وتصدير الخامات التعدينية: الفوسفات، الكوارتز، الفلدسبار، التلك وغيرها، من مناجم سفاجا والحمراوين والقصير وأبو غصون.</p>
+<p lang-en>El Nasr Mining — a Holding Company for Metallurgical Industries affiliate (public sector). Extraction, processing and export of phosphate, quartz, feldspar, talc and more, from mines at Safaga, El Hamrawein, El Quseir and Abu Ghusun.</p>
+<a class="btn" href="#products" lang-ar>استكشف المنتجات</a><a class="btn" href="#products" lang-en>Explore products</a>
+<a class="btn ghost" href="#contact" lang-ar>اطلب عرض سعر</a><a class="btn ghost" href="#contact" lang-en>Request a quote</a>
+</div>
+<section id="about">
+<h2 lang-ar>من نحن</h2><h2 lang-en>Who we are</h2>
+<p class="sub" lang-ar>تأسست بالقرار الجمهوري رقم 914 لسنة 1960 تحت اسم "شركة النصر للفوسفات".</p>
+<p class="sub" lang-en>Established by Presidential Decree No. 914 of 1960 as "El Nasr Phosphate Co."</p>
+<div class="stats">
+<div class="stat"><b>1960</b><span lang-ar>سنة التأسيس</span><span lang-en>Founded</span></div>
+<div class="stat"><b>2060</b><span lang-ar>تجديد النشاط حتى</span><span lang-en>Concession renewed until</span></div>
+<div class="stat"><b>4+</b><span lang-ar>مناطق تعدين</span><span lang-en>Mining zones</span></div>
+<div class="stat"><b>ISO</b><span lang-ar>نظم إدارة الجودة</span><span lang-en>Quality systems</span></div>
+</div>
+</section>
+<section id="products">
+<h2 lang-ar>منتجاتنا</h2><h2 lang-en>Our products</h2>
+<p class="sub" lang-ar>خامات تعدينية للسوق المحلي والتصدير.</p><p class="sub" lang-en>Mineral ores for the domestic market and export.</p>
+<div class="grid">
+<div class="card"><span class="tag" lang-ar>الأكثر طلباً</span><span class="tag" lang-en>Flagship</span><h3 lang-ar>فوسفات</h3><h3 lang-en>Phosphate</h3><p lang-ar>استخراج وطحن الفوسفات من مناجم البحر الأحمر (سفاجا، الحمراوين، القصير).</p><p lang-en>Phosphate extraction and milling from Red Sea mines (Safaga, El Hamrawein, El Quseir).</p></div>
+<div class="card"><h3 lang-ar>كوارتز</h3><h3 lang-en>Quartz</h3><p lang-ar>خامات كوارتز عالية النقاء للصناعات الزجاجية والإلكترونية.</p><p lang-en>High-purity quartz for glass and electronics industries.</p></div>
+<div class="card"><h3 lang-ar>فلدسبار</h3><h3 lang-en>Feldspar</h3><p lang-ar>فلدسبار للسيراميك والخزف والزجاج.</p><p lang-en>Feldspar for ceramics, porcelain and glass.</p></div>
+<div class="card"><h3 lang-ar>تلك وخامات أخرى</h3><h3 lang-en>Talc &amp; other ores</h3><p lang-ar>تلك، ألمونيت (أبو غصون)، وخامات متنوعة حسب الطلب.</p><p lang-en>Talc, aluminite (Abu Ghusun) and other ores on demand.</p></div>
+</div>
+</section>
+<section id="sites" class="strip">
+<h2 lang-ar>المناجم والموانئ</h2><h2 lang-en>Mines &amp; ports</h2>
+<p class="sub" style="color:#9aa3b2" lang-ar>شبكة مواقع تغطي البحر الأحمر وجنوب مصر مع موانئ تصدير.</p>
+<p class="sub" style="color:#9aa3b2" lang-en>A site network across the Red Sea and Upper Egypt with export ports.</p>
+<div class="grid">
+<div class="card"><h3 lang-ar>سفاجا</h3><h3 lang-en>Safaga</h3><p lang-ar>مناجم فوسفات البحر الأحمر وميناء التصدير.</p><p lang-en>Red Sea phosphate mines and export port.</p></div>
+<div class="card"><h3 lang-ar>الحمراوين والقصير</h3><h3 lang-en>El Hamrawein &amp; El Quseir</h3><p lang-ar>مواقع تعدين تاريخية على ساحل البحر الأحمر.</p><p lang-en>Historic mining sites on the Red Sea coast.</p></div>
+<div class="card"><h3 lang-ar>أبو غصون</h3><h3 lang-en>Abu Ghusun</h3><p lang-ar>الشركة المعدنية للألمونيت — 85 كم جنوب مرسى علم.</p><p lang-en>Aluminite operations — 85 km south of Marsa Alam.</p></div>
+<div class="card"><h3 lang-ar>المحاميد / إدفو / أسوان</h3><h3 lang-en>El Mahamid / Edfu / Aswan</h3><p lang-ar>الفرع الرئيسي والإدارة.</p><p lang-en>Head branch and administration.</p></div>
+</div>
+</section>
+<section id="investors">
+<h2 lang-ar>علاقات المستثمرين</h2><h2 lang-en>Investor relations</h2>
+<p class="sub" lang-ar>القوائم المالية، تقارير مراقب الحسابات، المناقصات والمزايدات — في مكان واحد واضح.</p>
+<p class="sub" lang-en>Financial statements, auditor reports, tenders and auctions — in one clear place.</p>
+<div class="grid">
+<div class="card"><h3 lang-ar>القوائم المالية</h3><h3 lang-en>Financial statements</h3><p lang-ar>أرشيف سنوي منظم وقابل للتحميل.</p><p lang-en>Organized, downloadable annual archive.</p></div>
+<div class="card"><h3 lang-ar>مناقصات ومزايدات</h3><h3 lang-en>Tenders</h3><p lang-ar>تنبيهات فورية ومواعيد إغلاق واضحة.</p><p lang-en>Instant alerts and clear closing dates.</p></div>
+<div class="card"><h3 lang-ar>وظائف خالية</h3><h3 lang-en>Careers</h3><p lang-ar>تقديم إلكتروني مباشر بدل الطرق الورقية.</p><p lang-en>Direct online applications instead of paper routes.</p></div>
+</div>
+</section>
+<section id="contact">
+<h2 lang-ar>اتصل بنا</h2><h2 lang-en>Contact</h2>
+<div class="grid">
+<div class="card"><h3 lang-ar>الفرع الرئيسي</h3><h3 lang-en>Head branch</h3><p lang-ar>المحاميد / إدفو / أسوان — تليفون: 097/2890321</p><p lang-en>El Mahamid / Edfu / Aswan — Tel: +20 97 289 0321</p></div>
+<div class="card"><h3 lang-ar>مكتب القاهرة</h3><h3 lang-en>Cairo office</h3><p lang-ar>23 شارع طلعت حرب، القاهرة — تليفون: 02/23955734</p><p lang-en>23 Talaat Harb St, Cairo — Tel: +20 2 2395 5734</p></div>
+<div class="card"><h3>Email</h3><p>info@elnasrmining.com</p></div>
+</div>
+</section>
+<footer>
+<p><span lang-ar>نموذج مفاهيمي غير رسمي أعده </span><span lang-en>Unofficial concept demo by </span><a href="https://zopair.github.io/Zubair-Engineering-Lab/">Aly Zopair — Zubair Engineering Lab</a> · 2026</p>
+</footer>
+</body>
+</html>
